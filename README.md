@@ -1,0 +1,2 @@
+# Adaptive-Building-Structural-Health-Monitoring-Network-with-Sensor-Self-Recovery
+Adaptive SHM network for a 3-storey frame using ESP32, ESP-NOW, and a Python gateway. Features time-synchronized vibration monitoring, temperature-compensated damage detection, sensor fault isolation (stuck, drift, noisy, biased, silent), self-recovery, virtual sensors with uncertainty, and node-loss rerouting. Research prototype.
